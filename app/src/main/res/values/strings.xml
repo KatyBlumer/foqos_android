@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Foqos</string>
+    <string name="accessibility_service_description">Foqos uses this service to block distracting apps during your focus sessions. When a blocked app is opened, Foqos will redirect you back to the home screen or show a motivational message.</string>
+    <string name="notification_channel_name">Focus Sessions</string>
+    <string name="notification_channel_description">Notifications for active focus sessions</string>
+</resources>
